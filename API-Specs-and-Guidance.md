@@ -1,5 +1,6 @@
+This captures the various guidance that should be considered while designing API.
 
-This captures the various API specifications and guidance that should be used for designing API.
+# Error handling
 
 ## Error notification
 
@@ -11,4 +12,10 @@ API may choose to provide one or more of the following versions
 
 ## Interface Design
 
+The following guidance may be used to design features and API specs
+
+### Small interface with supporting APIs
+
+Each functionality is split across multiple interfaces each with < 4 closely related functions. The implementation(s) can implement one or more capabilities. Corresponding functions are provided that accept the object of base type and then cast to function specific interface
+Similar to how errors package uses `error` interface as base class but extends the capabilities through `wrap`, `As` using a combination of interface and function.
 
