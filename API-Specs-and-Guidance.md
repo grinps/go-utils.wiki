@@ -16,8 +16,7 @@ The following guidance may be used to design features and API specs
 
 ### Small interface with supporting APIs
 
-Each functionality is split across multiple interfaces each with < 4 closely related functions. The implementation(s) can implement one or more capabilities. Corresponding functions are provided that accept the object of base type and then cast to function specific interface
-Similar to how errors package uses `error` interface as base class but extends the capabilities through `wrap`, `As` using a combination of interface and function.
+Each functionality is split across multiple interfaces each with < 4 closely related functions. The implementation(s) can implement one or more capabilities. Corresponding package functions are provided that accept the object of base type and then cast to function specific interface similar to how errors package uses `error` interface as base class but extends the capabilities through `wrap`, `As` using a combination of interface and function.
 
 # Interface 
 
@@ -28,4 +27,8 @@ Any package that contains interfaces needs a way to allow external callers to pr
 1. Factory methods/implementations - provided as part of API signature or configured as package variable.
 2. Choke Objects - Choke Objects that provide chained builders for creating new objects. e.g. func (kingdom *Kingdom) GetAnimalBuilder()
 
+# API
 
+## Read using write
+
+Setting nil to 
